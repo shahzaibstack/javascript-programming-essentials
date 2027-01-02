@@ -41,4 +41,3 @@ function showweatherDetails(event) {
 
 document.getElementById('weatherForm')
     .addEventListener('submit', showweatherDetails);
-
