@@ -1,0 +1,33 @@
+
+{
+    "articles": [
+        {
+            "title": "Healthy Eating",
+            "description": "Eating healthy food helps maintain good health.",
+            "ways_to_achieve": [
+                "Eat fruits and vegetables",
+                "Drink enough water",
+                "Avoid excessive junk food"
+            ],
+            "benefits": [
+                "Improves overall health",
+                "Provides energy",
+                "Strengthens the immune system"
+            ]
+        },
+        {
+            "title": "Regular Exercise",
+            "description": "Physical activity helps keep the body healthy.",
+            "ways_to_achieve": [
+                "Walk regularly",
+                "Play outdoor games",
+                "Practice stretching"
+            ],
+            "benefits": [
+                "Improves fitness",
+                "Strengthens muscles",
+                "Supports mental well-being"
+            ]
+        }
+    ]
+}
